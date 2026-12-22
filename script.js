@@ -76,6 +76,11 @@
       id: 'plan-avulsa',
       list: ['Avaliação completa com adipômetro', 'Plano alimentar individualizado', 'Suporte via WhatsApp'],
     },
+    trimestral: {
+      title: 'Plano Trimestral',
+      id: 'plan-trimestral',
+      list: ['3 consultas de acompanhamento', 'Ajustes a cada retorno', 'Suporte via WhatsApp durante os 3 meses'],
+    },
     semestral: {
       title: 'Plano Semestral',
       id: 'plan-semestral',
@@ -100,9 +105,10 @@
 
   function recommend({ goal, history, horizon }) {
     let plan = horizon === 'long' ? 'anual' : horizon === 'mid' ? 'semestral' : 'avulsa';
-    if (plan === 'avulsa' && (history === 'relapse' || history === 'plateau')) plan = 'semestral';
+    if (plan === 'avulsa' && (history === 'relapse' || history === 'plateau')) plan = 'trimestral';
     let text = `${GOAL_TEXT[goal]} ${HISTORY_TEXT[history]}`;
     if (plan === 'avulsa') text += ' Uma consulta avulsa já te dá o ponto de partida e um plano em mãos.';
+    if (plan === 'trimestral') text += ' Três meses dão tempo de testar, ajustar e ver o corpo responder.';
     if (plan === 'semestral') text += ' Seis meses é o tempo pra mudança aparecer e se firmar.';
     if (plan === 'anual') text += ' Um ano inteiro permite passar por todas as fases com a estratégia certa.';
     return { plan, text };
