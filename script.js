@@ -316,6 +316,39 @@
     update();
   }
 
+  /* ---------- O que você recebe: abas do celular ---------- */
+  function initKit() {
+    const kit = $('.kit');
+    if (!kit) return;
+    const tabs = $$('.kit-tab'), screens = $$('.ks');
+    const show = i => {
+      tabs.forEach((t, k) => {
+        t.classList.toggle('active', k === i);
+        t.setAttribute('aria-selected', k === i);
+        t.tabIndex = k === i ? 0 : -1;
+      });
+      screens.forEach((s, k) => s.classList.toggle('on', k === i));
+    };
+    const pick = i => { kit.classList.remove('auto'); show(i); };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => pick(i));
+      t.addEventListener('keydown', e => {
+        const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+        if (!step) return;
+        e.preventDefault();
+        const n = (i + step + tabs.length) % tabs.length;
+        pick(n); tabs[n].focus();
+      });
+      // a barrinha da aba ativa terminou: passa para a próxima
+      t.addEventListener('animationend', e => { if (e.animationName === 'kitbar') show((i + 1) % tabs.length); });
+    });
+    show(0);
+    if (reduce || !('IntersectionObserver' in window)) return;
+    kit.classList.add('auto');
+    new IntersectionObserver(([e]) => kit.classList.toggle('seen', e.isIntersecting), { threshold: .3 }).observe($('.phone'));
+  }
+
+  initKit();
   initWhere();
   initCopy();
   initGiant();
