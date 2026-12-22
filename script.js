@@ -84,7 +84,7 @@
     anual: {
       title: 'Plano Anual',
       id: 'plan-anual',
-      list: ['12 consultas de acompanhamento', 'Estratégia ajustada a cada fase', 'eBook exclusivo de bônus'],
+      list: ['12 consultas de acompanhamento', 'Estratégia ajustada a cada fase', 'eBook exclusivo de bônus (em breve)'],
     },
   };
   const GOAL_TEXT = {
