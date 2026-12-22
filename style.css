@@ -339,9 +339,10 @@ em{font-style:normal}
 .macro-bar i:nth-child(3){background:var(--petrol)}
 .macro ul{list-style:none;display:flex;justify-content:space-between;font-size:.72rem}
 .macro li b{display:block;color:var(--petrol);font-size:.85rem}
-.meal{padding:11px 14px;font-size:.79rem;line-height:1.4;color:var(--muted)}
-.meal p{display:flex;gap:8px;align-items:baseline;color:var(--petrol);font-size:.9rem}
-.meal time{font-size:.74rem;font-weight:700;color:#00789c}
+.meal{padding:10px 12px;font-size:.79rem;line-height:1.4;color:var(--muted)}
+.meal p{display:flex;gap:6px;white-space:nowrap;align-items:baseline;color:var(--petrol);font-size:.83rem}
+.meal i{font-style:normal;font-size:.66rem;font-weight:600;padding:1px 6px;border-radius:99px;background:var(--paper)}
+.meal em{margin-left:auto;font-size:.74rem;font-weight:700;color:#00789c;white-space:nowrap}
 .fat{padding:14px 16px}
 .fat p{display:flex;justify-content:space-between;align-items:baseline;color:var(--muted);margin-bottom:6px}
 .fat p b{font-family:var(--display);font-size:1.6rem;letter-spacing:-.03em;color:var(--petrol)}
