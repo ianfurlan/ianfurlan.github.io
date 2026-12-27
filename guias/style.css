@@ -39,7 +39,7 @@ h3{font-size:clamp(1.6rem,2.500vw,2.300rem);letter-spacing:-.035em;line-height:1
 .lv3 i{position:absolute;top:3px;bottom:3px;right:-13px;width:14px;transform-origin:left;transform:rotateY(90deg);background:repeating-linear-gradient(90deg,#fff 0 1.500px,#bcdbe6 1.500px 3px)}
 
 /* guias */
-.guia{padding:clamp(80px,10vw,150px) var(--gut) clamp(70px,8vw,120px)}
+.guia{overflow-x:clip;padding:clamp(80px,10vw,150px) var(--gut) clamp(70px,8vw,120px)}
 .claro{background:#fff;--papel:#eaf6fb;--linha:#cfe3ec;--tom:var(--mar)}
 .escuro{background:var(--petrol);color:#fff;--papel:#04354c;--linha:#2a627b;--tom:var(--ceu)}
 .ceu{background:var(--palido);--papel:#fff;--linha:#a9d6e6;--tom:var(--mar)}
