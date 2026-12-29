@@ -129,8 +129,8 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .kit{background:var(--noite);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.250fr);gap:40px;padding:0 var(--gut);overflow:hidden;min-height:560px}
 .kit-t{padding:clamp(70px,9vw,130px) 0;align-self:center;position:relative;z-index:1}.kit-t h2{max-width:7em}.kit-t .res{max-width:23em}
 .kit-l{display:flex;justify-content:center;gap:clamp(10px,1.600vw,26px);align-items:flex-start;transform:rotate(-8deg);margin:56px -20px -170px 0}
-.kit-l img{width:clamp(120px,17vw,270px);height:auto;border-radius:8px;box-shadow:0 30px 60px -20px #000a}
-.kit-l img:nth-child(1){margin-top:70px}.kit-l img:nth-child(2){margin-top:36px}.kit-l img:nth-child(3){margin-top:0}
+.kit-l img{width:clamp(100px,13.2vw,215px);height:auto;border-radius:8px;box-shadow:0 30px 60px -20px #000a}
+.kit-l img:nth-child(1){margin-top:96px}.kit-l img:nth-child(2){margin-top:64px}.kit-l img:nth-child(3){margin-top:32px}
 
 .passos,.duvidas{padding:clamp(76px,9vw,130px) var(--gut);max-width:calc(1480px + var(--gut)*2);margin:auto}
 .passos ol{list-style:none;counter-reset:p;padding:0;margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,64px)}
@@ -167,7 +167,7 @@ footer{background:var(--ceu);padding:clamp(70px,8vw,120px) var(--gut) 40px}
   .pedido{min-height:2.200em}
   .potes{gap:8px;margin-top:22px}.potes button{padding:0 14px;font-size:.92rem}.pv-pote{grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:20px}
   .pergs>div{gap:14px}.pergs button{min-width:54px}
-  .kit{grid-template-columns:minmax(0,1fr);gap:0}.kit-t{padding-bottom:20px}.kit-t h2,.kit-t .res{max-width:none}.kit-l{margin:34px -6px -90px}.kit-l img{width:30vw}.kit-l img:nth-child(1){margin-top:44px}.kit-l img:nth-child(2){margin-top:22px}
+  .kit{grid-template-columns:minmax(0,1fr);gap:0}.kit-t{padding-bottom:20px}.kit-t h2,.kit-t .res{max-width:none}.kit-l{margin:34px -6px -90px}.kit-l{gap:8px;margin-bottom:-50px}.kit-l img{width:23vw}.kit-l img:nth-child(1){margin-top:48px}.kit-l img:nth-child(2){margin-top:32px}.kit-l img:nth-child(3){margin-top:16px}
   .passos ol{grid-template-columns:1fr;gap:34px;margin-top:34px}
   .passos li{display:grid;grid-template-columns:64px 1fr}.passos li::before{grid-row:1/3;margin:0;font-size:3.800rem}
   .duvidas{grid-template-columns:minmax(0,1fr);gap:20px}
