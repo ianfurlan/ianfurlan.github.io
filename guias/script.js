@@ -110,3 +110,11 @@ $$('.livro').forEach(e=>{const l=e.livro=new Livro(e);
 /* aonde você vai */
 {const g=$('#lugares'),p=$('#pedido'),b=$$('button',g),m=x=>{b.forEach(y=>y.setAttribute('aria-pressed',x===y));p.textContent=x.dataset.t};
  g.addEventListener('click',e=>{const x=e.target.closest('button');if(x)m(x)});m(b[4])}
+
+
+/* prateleira de suplementos: nível 0 a 4 = quanto o pote enche, igual no guia */
+{const P=[['Creatina',4,'Funciona','Para força e massa muscular, junto com o treino.'],['Whey',4,'Funciona','Fecha a proteína do dia quando a comida não dá conta.'],['Cafeína',4,'Funciona','Ajuda no fôlego, na força e na velocidade. Também tira o sono.'],['Ômega-3',2,'Depende','Baixa o triglicérides. Não é um seguro para o coração.'],['Melatonina',2,'Depende','Na média, 7 minutos a menos para pegar no sono.'],['Magnésio',1,'Depende','Ficou famoso pela cãibra, mas os estudos não confirmaram.'],['BCAA',1,'Não compensa','Whey, ovo, carne, leite e soja já trazem o BCAA.'],['Termogênico',1,'Não compensa','O que se sente costuma ser a cafeína.'],['Colágeno para a pele',1,'Não compensa','Nos estudos sem dinheiro da indústria, o benefício some.'],['Detox',0,'Não compensa','O fígado e os rins já fazem esse trabalho todos os dias.']];
+ const F=['vazio','quase vazio','pela metade','quase cheio','cheio'],g=$('#potes'),o=$('#prova-pote'),n=$('.nivel');
+ g.innerHTML=P.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');const b=$$('button',g);
+ const m=i=>{const p=P[i];b.forEach((e,j)=>e.setAttribute('aria-pressed',j===i));n.style.setProperty('--n',[0,.27,.52,.75,.95][p[1]]);o.innerHTML=`<b>${p[2]}</b><span>${p[0]}: pote ${F[p[1]]}</span>${p[3]}`};
+ g.addEventListener('click',e=>{const x=e.target.closest('button');if(x)m(+x.dataset.i)});m(0)}
